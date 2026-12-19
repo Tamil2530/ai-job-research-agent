@@ -1,0 +1,14 @@
+
+-------AI job match report-------
+Rank : 1
+Job: React Developer
+Match: 50.0%
+Matched skills: ['React', 'JavaScript', 'HTML', 'CSS', 'Tailwind CSS']
+Missing skills: ['REST API', 'Git', 'React Hooks', 'Component-based architecture', 'API integration']
+----------------------------
+Rank : 2
+Job: Junior Python Developer
+Match: 12.5%
+Matched skills: ['Python']
+Missing skills: ['SQL', 'Django', 'REST API', 'Git', 'AWS', 'Object-oriented programming', 'Database management']
+----------------------------
